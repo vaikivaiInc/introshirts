@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop Trinidad &amp; Tobago — IntrosHIrts</title>
+<meta name="description" content="Shop IntrosHIrts in Trinidad and Tobago: The Intro Shirts, limited sizes and colours, $150 TTD.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="announcement">A little quiet. A lot of personality. ♡</div>
+
+<header class="site">
+  <div class="nav">
+    <a class="logo" href="index.html" aria-label="IntrosHIrts home"><img src="assets/logo.svg" alt="IntrosHIrts"></a>
+    <nav class="navlinks" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a class="active" href="shop.html" aria-current="page">Shop</a>
+      <a href="story.html">Our Story</a>
+      <a href="community.html">Community</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="story-hero">
+  <span class="tag-label">Shop</span>
+  <h1>Shop Trinidad &amp; Tobago</h1>
+  <p>Intros<span class="hi">HI</span>rts has landed in T&amp;T! A small first batch of The Intro Shirts. All prices in Trinidad &amp; Tobago dollars (TTD).</p>
+  <div class="ships-to"><img class="flag" src="assets/Trinidad%20Flag.jpeg" alt="Flag of Trinidad and Tobago">Available in Trinidad &amp; Tobago</div>
+  <nav class="country-tabs" aria-label="Choose your country">
+    <a href="shop.html"><img class="flag" src="assets/Canada%20Flag.jpeg" alt="">Canada</a>
+    <a class="active" href="shop-tt.html" aria-current="page"><img class="flag" src="assets/Trinidad%20Flag.jpeg" alt="">Trinidad &amp; Tobago</a>
+  </nav>
+</section>
+
+<section class="products" id="shop">
+  <div class="wrap">
+    <div class="center">
+      <span class="tag-label">Limited stock</span>
+      <h2 class="section-title">The Intro Shirts</h2>
+      <p class="lede">Stay quietly you. No small talk required — your shirt has already said it. Same design as in Canada, in limited sizes and colours.</p>
+    </div>
+    <div class="products-grid">
+      <article class="product-card">
+        <img src="assets/tee-front.jpg" alt="Front of a black Intro Shirt with the My to-do list design on the chest" width="1152" height="1412" loading="lazy">
+        <div class="product-meta">
+          <div><h3>Front</h3><p>“My to-do list” on the chest</p></div>
+          <span class="pill limited">Limited stock</span>
+        </div>
+      </article>
+      <article class="product-card">
+        <img src="assets/tee-back.jpg" alt="Back of a black Intro Shirt with the IntrosHIrts logo across the shoulders" width="1152" height="1412" loading="lazy">
+        <div class="product-meta">
+          <div><h3>Back</h3><p>Intros<span class="hi">HI</span>rts logo across the back</p></div>
+          <span class="pill limited">Limited stock</span>
+        </div>
+      </article>
+    </div>
+    <div class="options-bar">
+      <ul class="swatches" aria-label="Price"><li class="opt-label">Price</li><li class="price">$150<span class="currency">TTD</span></li></ul>
+      <div class="stock-wrap" style="padding-top:14px;border-top:1px solid var(--line)">
+        <span class="opt-label">What's available</span>
+        <table class="stock" id="stock-table">
+          <thead><tr><th scope="col">Colour</th><th scope="col">S</th><th scope="col">M</th><th scope="col">L</th><th scope="col">XL</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="enquire">Other designs and merch — coming soon to Trinidad &amp; Tobago.</p>
+      <a class="btn order-btn" href="#order">Order now · T-shirt $150 TTD</a>
+    </div>
+  </div>
+</section>
+
+<section class="order" id="order">
+  <div class="order-inner">
+    <div class="center">
+      <span class="tag-label">Order now · Trinidad &amp; Tobago</span>
+      <h2 class="section-title">Place your order</h2>
+      <p class="lede">Pick your colour and size. We'll email you back to confirm your order and arrange payment and delivery or pick-up in T&amp;T.</p>
+    </div>
+    <form class="order-form" id="order-form" action="https://formsubmit.co/ritchie.ramdass@outlook.com" method="POST">
+      <input type="hidden" name="_subject" value="New IntrosHIrts order — Trinidad & Tobago">
+      <input type="hidden" name="_template" value="table">
+      <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="Country" value="Trinidad & Tobago">
+      <input type="hidden" name="Item" value="The Intro Shirt ($150 TTD)">
+      <input type="hidden" name="Total" id="o-total-field" value="$150 TTD">
+
+      <div class="form-banner"><img class="flag" src="assets/Trinidad%20Flag.jpeg" alt="">Ordering from Trinidad &amp; Tobago · The Intro Shirt · $150 TTD each</div>
+
+      <label class="field">Colour
+        <select name="Colour" id="o-colour" required></select>
+      </label>
+      <label class="field">Size
+        <select name="Size" id="o-size" required></select>
+      </label>
+      <label class="field">Quantity
+        <input type="number" name="Quantity" id="o-qty" min="1" max="1" value="1" required>
+      </label>
+      <label class="field">Your name
+        <input type="text" name="Name" autocomplete="name" required>
+      </label>
+      <label class="field">Your email
+        <input type="email" name="email" autocomplete="email" required>
+      </label>
+      <label class="field">Phone / WhatsApp (optional)
+        <input type="tel" name="Phone" autocomplete="tel">
+      </label>
+      <label class="field wide">Anything else we should know? (optional)
+        <textarea name="Notes" rows="2"></textarea>
+      </label>
+
+      <div class="order-foot">
+        <p class="order-total">Total: <b id="o-total">$150 TTD</b></p>
+        <button class="btn" type="submit">Send order →</button>
+      </div>
+      <div class="form-msg" id="order-msg" role="status"></div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="footer-inner">
+    <div>
+      <img src="assets/logo-white.svg" alt="IntrosHIrts">
+      <p>Quietly searching for kindred spirits. ♡</p>
+      <div class="footer-flags"><img src="assets/Canada%20Flag.jpeg" alt="Available in Canada"><img src="assets/Trinidad%20Flag.jpeg" alt="Available in Trinidad and Tobago"></div>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop Canada</a>
+      <a href="shop-tt.html">Shop Trinidad &amp; Tobago</a>
+      <a href="story.html">Our Story</a>
+      <a href="community.html">Community</a>
+    </nav>
+  </div>
+  <div class="footer-bottom">© 2026 Intros<span class="hi">HI</span>rts</div>
+</footer>
+
+<script src="site.js"></script>
+<script>
+(function () {
+  /* ===== T&T STOCK — update these numbers as shirts sell (0 = sold out) ===== */
+  var PRICE = 150;
+  var SIZES = ['Small', 'Medium', 'Large', 'XL'];
+  var STOCK = [
+    { colour: 'Black',          swatch: '#121214', qty: { Small: 1, Medium: 1, Large: 1, XL: 1 } },
+    { colour: 'Navy',           swatch: '#1f2a44', qty: { Small: 2, Medium: 2, Large: 0, XL: 0 } },
+    { colour: 'Charcoal/Grey',  swatch: '#4a4b50', qty: { Small: 1, Medium: 1, Large: 1, XL: 1 } }
+  ];
+  /* ======================================================================== */
+
+  // Stock table
+  var tbody = document.querySelector('#stock-table tbody');
+  STOCK.forEach(function (row) {
+    var tr = document.createElement('tr');
+    var th = document.createElement('th'); th.scope = 'row';
+    th.innerHTML = '<span class="dot" style="background:' + row.swatch + '"></span>' + row.colour;
+    tr.appendChild(th);
+    SIZES.forEach(function (s) {
+      var td = document.createElement('td'), n = row.qty[s] || 0;
+      td.className = n ? 'in' : 'out';
+      td.textContent = n ? n + ' left' : '—';
+      td.title = row.colour + ', ' + s + ': ' + (n ? n + ' available' : 'not available');
+      tr.appendChild(td);
+    });
+    tbody.appendChild(tr);
+  });
+
+  var form = document.getElementById('order-form');
+  var colour = document.getElementById('o-colour');
+  var size = document.getElementById('o-size');
+  var qty = document.getElementById('o-qty');
+  var totalText = document.getElementById('o-total');
+  var totalField = document.getElementById('o-total-field');
+  var submitBtn = form.querySelector('button[type="submit"]');
+
+  function rowFor(name) { return STOCK.filter(function (r) { return r.colour === name; })[0]; }
+  function available(row) { return SIZES.filter(function (s) { return (row.qty[s] || 0) > 0; }); }
+
+  function fillColours() {
+    colour.innerHTML = '';
+    STOCK.forEach(function (row) {
+      if (!available(row).length) return;
+      var o = document.createElement('option'); o.value = o.textContent = row.colour; colour.appendChild(o);
+    });
+    if (!colour.options.length) {
+      var o = document.createElement('option'); o.textContent = 'Sold out — more coming soon'; o.value = ''; colour.appendChild(o);
+      submitBtn.disabled = true;
+    }
+  }
+  function fillSizes() {
+    var row = rowFor(colour.value);
+    size.innerHTML = '';
+    if (!row) return;
+    available(row).forEach(function (s) {
+      var o = document.createElement('option'); o.value = s;
+      o.textContent = s + ' (' + row.qty[s] + ' left)';
+      size.appendChild(o);
+    });
+    setMax();
+  }
+  function setMax() {
+    var row = rowFor(colour.value);
+    var max = row ? (row.qty[size.value] || 1) : 1;
+    qty.max = max;
+    if ((parseInt(qty.value, 10) || 1) > max) qty.value = max;
+    total();
+  }
+  function total() {
+    var max = parseInt(qty.max, 10) || 1;
+    var n = Math.max(1, Math.min(max, parseInt(qty.value, 10) || 1));
+    var t = '$' + PRICE * n + ' TTD';
+    totalText.textContent = t; totalField.value = t;
+  }
+  function refresh() { fillColours(); fillSizes(); }
+
+  colour.addEventListener('change', fillSizes);
+  size.addEventListener('change', setMax);
+  qty.addEventListener('input', total);
+  refresh();
+
+  IntroForms.send(form, document.getElementById('order-msg'),
+    'Thank you! Your order is in. We’ll email you shortly to confirm.', 'IntrosHIrts order — Trinidad & Tobago', refresh);
+})();
+</script>
+</body>
+</html>
