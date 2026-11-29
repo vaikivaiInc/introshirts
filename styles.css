@@ -87,6 +87,14 @@ header.site { background: #fff; position: sticky; top: 0; z-index: 10; border-bo
 .bubble.one { top: -16px; right: 14px; transform: rotate(6deg); }
 .bubble.two { bottom: -16px; left: 14px; transform: rotate(-5deg); }
 
+/* Home: "Now available in" note under the story blurb */
+.available-in { margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--line); }
+.story-teaser .available-in p { font-size: 15px; margin: 6px 0 12px; }
+.available-flags { display: flex; flex-wrap: wrap; gap: 10px; }
+.available-flags a { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px 7px 8px; background: #fff; border: 1.5px solid var(--line); border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+.available-flags a:hover { border-color: var(--teal); color: var(--teal-deep); }
+.available-flags .flag { height: 20px; }
+
 /* ---------- Flags & country picker ---------- */
 .flag { display: inline-block; height: 1em; width: auto; border-radius: 3px; box-shadow: 0 0 0 1px rgba(38, 37, 37, .15); vertical-align: -0.12em; }
 .ships-to { display: inline-flex; align-items: center; gap: 10px; margin-top: 18px; padding: 8px 16px 8px 10px; background: #fff; border-radius: 999px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; box-shadow: 0 6px 18px rgba(38, 37, 37, .07); }
